@@ -34,4 +34,4 @@ I led the UX research, ran usability tests with 14 participants, and wrote the 2
 **Workflow:** Git & GitHub · JUnit · API testing · CI/CD with GitHub Actions
 
 ### Find me
-🌐 [Portfolio](https://btsolo.github.io/Portfolio/) · ✉️ titusbusolo@gmail.com
+🌐 [Portfolio](https://btsolo.github.io/) · ✉️ titusbusolo@gmail.com
