@@ -1,6 +1,6 @@
 ## Hi, I'm Titus Busolo 👋
 
-**Aspiring Java engineer** · Computer Science student at Kabarak University · Nairobi, Kenya
+**Aspiring Java engineer** · Computer Scientist/ Ui/Ux Developer   · Nairobi, Kenya
 
 I build backend systems in **Java and Spring Boot**, and I design the interfaces people use to work with them. I'm most interested in the space where **software engineering meets Human-Computer Interaction (HCI)**: research the users, design the experience, then build it properly.
 
